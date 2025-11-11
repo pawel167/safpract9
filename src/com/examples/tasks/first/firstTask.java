@@ -1,0 +1,23 @@
+package com.examples.tasks.first;
+
+public class firstTask {
+    public static void outPut(){
+        Cat cat = new Cat();
+        cat.catchMouse();
+        cat.giveVoice();
+
+        Dog dog = new Dog();
+        dog.bringStick();
+        dog.play();
+
+        Hamster hamster = new Hamster();
+        hamster.hideFood();
+        hamster.sleep();
+
+        Fish fish = new Fish();
+        fish.sleep();
+
+        Spider spider = new Spider();
+        System.out.println("У паука " + spider.getPawsCount() + " лапок.");
+    }
+}
